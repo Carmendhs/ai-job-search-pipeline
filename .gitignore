@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+# Real job-ad exports used for local regression runs stay out of the repo
+data/
+*.json
